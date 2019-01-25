@@ -1,6 +1,6 @@
 ** (Manual Installation instructions) **
 
-_**The GRAFT WooCommerce Plugin**_ - allows WooCommerce stores to accept CryptoCurrency (Bitcoin, Ethereum and GRFT) payments.
+_**GRAFT WooCommerce Plugin**_ - allows WooCommerce stores to accept CryptoCurrency (Bitcoin, Ethereum and GRFT) payments.
 
 ## Prerequisites:
 - Your online store based on WordPress (you have to do it yourself)
