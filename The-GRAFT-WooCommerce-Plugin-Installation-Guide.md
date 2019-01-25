@@ -15,6 +15,7 @@ _**The GRAFT WooCommerce Plugin**_ - allows WooCommerce stores to accept CryptoC
 
 ### 1. Install plugin:
 1.1. Plugin for WooCommerce is in  directory  src/payment-gateway/PaymentGateway/Plugins/WooCommercePlugin.zip 
+
 1.2. Download plugin - you can download plugin two ways
 
 **Via FTP**
@@ -27,28 +28,32 @@ _**The GRAFT WooCommerce Plugin**_ - allows WooCommerce stores to accept CryptoC
 1.2.3. Go to  WordPress Dashboard.
 1.2.4. Enter menu  Plugins -> Add New(Pic.2):
 
+![2019-01-25_14-07-51](https://user-images.githubusercontent.com/45132833/51767866-42194f80-20e7-11e9-88e1-731850fad9d3.png)
 
 Pic.2
 
 1.2.5. Navigate ADD Plugins -> Add Plugin(Pic.3,1):
 
+![2019-01-25_14-25-30](https://user-images.githubusercontent.com/45132833/51767868-42b1e600-20e7-11e9-8c8f-27f33bcb21a5.png)
 
 Pic.3
 
 1.3. Choose (Pic.4,[3]) the WooCommercePlugin.zip file and press button “Install Now” (Pic.4,[4]):
 
+![2019-01-25_14-18-11](https://user-images.githubusercontent.com/45132833/51767867-42b1e600-20e7-11e9-98d8-8eb84b7fcb06.png)
 
 Pic.4
 
 ### 2. Activate plugin
 2.1. Press button “Activate Plagin” (Pic.5,[1]):
 
+![2019-01-25_17-21-51](https://user-images.githubusercontent.com/45132833/51767875-434a7c80-20e7-11e9-955e-0d3b5095b846.png)
 
 Pic.5
 
-
 2.2. Plugin is activated if you can see screen(Pic.6,[1]):
 
+![2019-01-25_14-43-37](https://user-images.githubusercontent.com/45132833/51767870-42b1e600-20e7-11e9-8a3d-b0d43d2027ab.png)
 
 Pic.6
 
@@ -61,15 +66,20 @@ Pic.6
 ### 4. Configure setting:
 4.1 Go to menu WooCommerce > Settings (Pic.7):
 
+![2019-01-25_14-55-09](https://user-images.githubusercontent.com/45132833/51767871-42b1e600-20e7-11e9-8d30-4a1da628f37d.png)
 
 Pic.7
 
 4.2. Press bookmark “Payments” (Pic.8):
 
+![2019-01-25_17-43-38](https://user-images.githubusercontent.com/45132833/51767876-434a7c80-20e7-11e9-9222-566faa28f93a.png)
+
 Pic.8
 
 4.3. Select row GRAFT (Pic.8,[1]) and press button Manage (Pic.8,[2]) 
 4.3. Enter API credentials (Pic.9): 
+
+![2019-01-25_17-49-58](https://user-images.githubusercontent.com/45132833/51767877-43e31300-20e7-11e9-9ea3-0295bf5505fb.png)
 
 Pic.9
 where:
@@ -80,7 +90,8 @@ For saving information  enable the plugin and press button “Save changes”(Pi
 
 4.4. Go to menu WooCommerce > Settings (Pic.7) again, press bookmark “Payment” (Pic.10):
 
+![2019-01-25_15-22-35](https://user-images.githubusercontent.com/45132833/51767873-434a7c80-20e7-11e9-8bc8-1555814f1be0.png)
+
 Pic.10
 
 Plugin is installed successfully if you can see on the screen record (Pic.10,[1]) and on the button Manage you can see filled API credentials (Pic.9).
-
