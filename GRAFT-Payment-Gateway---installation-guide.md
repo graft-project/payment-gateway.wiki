@@ -364,13 +364,14 @@ In this section, you can edit ‘Validity’ and ‘TolerancePeriod’ parameter
 **TolerancePeriod** – time period in milliseconds in which it is allowed to use stored exchange rate. This parameter used when there are issues accessing the rate server – in this period if the new rate cannot get, old rate will be used.  After the expiration of the Tolerance Period, an error will be produced when trying to make a payment through the gateway.
  
 **6.5. PaymentService** – this section contains settings for Pay-out Broker.
-
+```
   "PaymentService": {
     "PaymentTimeout": 960000,
     "DapiUrl": "http://localhost:28690/dapi/v2.0/",
     "GraftWalletAddress": "F...",
     "GraftWalletUrl": "http://localhost:29800/"
   }
+```
 where:
 
 **PaymentTimeout** – wallet time-out (15min)
